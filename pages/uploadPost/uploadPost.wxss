@@ -1,0 +1,118 @@
+/* 全局容器样式 */
+.container {
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+}
+
+/* 页面标题样式 */
+.page-title {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* 输入组样式 */
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: nowrap;
+}
+
+/* 标签通用样式 */
+.label {
+    width: 70px;
+    color: #666;
+    font-size: 14px;
+    flex-shrink: 0;
+    text-align: right;
+    padding-right: 10px; /* 修正为正数内边距 */
+}
+
+/* 输入框通用样式 */
+.input-field {
+    border: 1px solid #ccc;
+    padding: 5px;
+    border-radius: 6px;
+    font-size: 14px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    transition: border-color 0.3s ease;
+}
+
+.input-field:focus {
+    border-color: #007aff;
+    outline: none;
+}
+
+/* 标题输入框样式 */
+.title-input-field {
+    height: 30px;
+}
+
+/* 内容输入框样式 */
+.content-input-field {
+    min-height: 100px;
+    height: 120px;
+    resize: vertical;
+}
+
+/* 按钮通用样式 */
+.button {
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+/* 文件选择按钮样式 */
+.file-button {
+    background-color: #007aff;
+    color: white;
+    margin-left: 10px;
+}
+
+.file-button:hover {
+    background-color: #0056b3;
+}
+
+/* 文件信息显示样式 */
+.file-info {
+    margin-left: 10px;
+    color: #666;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+/* 移除文件按钮样式 */
+.remove-button {
+    background-color: #ff4d4f;
+    color: white;
+    padding: 6px 12px;
+    font-size: 12px;
+    margin-left: 10px;
+}
+
+.remove-button:hover {
+    background-color: #d9363e;
+}
+
+/* 保存按钮样式 */
+.action-button {
+    background-color: #007aff;
+    color: white;
+}
+
+.action-button:hover {
+    background-color: #0056b3;
+}    

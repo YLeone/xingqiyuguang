@@ -1,0 +1,5 @@
+<view class="container">
+    <view class="page-title">{{pageTitle}}</view>
+    <button bindtap="goToClassManagement" class="action-button">班级管理</button>
+    <!-- 原有的学生管理内容 -->
+</view>    

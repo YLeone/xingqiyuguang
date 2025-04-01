@@ -1,0 +1,20 @@
+<view class="container">
+    <view class="page-title">{{pageTitle}}</view>
+    <view class="input-group title-group">
+        <label class="title-label">标题：</label>
+        <input placeholder="请输入标题" bindinput="onTitleInput" class="input-field title-input-field" />
+    </view>
+    <view class="input-group content-group">
+        <label class="content-label">内容：</label>
+        <textarea placeholder="请输入内容" bindinput="onContentInput" class="input-field content-input-field" />
+    </view>
+    <view class="input-group file-group">
+        <label class="file-label">上传文件：</label>
+        <button bindtap="chooseFile" class="action-button file-button">选择文件</button>
+        <view wx:if="{{filePath}}" class="file-info">
+            已选择文件：{{filePath.split('/').pop()}}
+            <button bindtap="removeFile" class="remove-button">移除</button>
+        </view>
+    </view>
+    <button bindtap="savePost" class="action-button">{{saveButtonText}}</button>
+</view>    

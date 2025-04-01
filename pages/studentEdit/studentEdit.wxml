@@ -1,0 +1,24 @@
+<view class="container">
+    <view class="page-title">{{pageTitle}}</view>
+    <view class="input-group">
+        <label>姓名：</label>
+        <input placeholder="请输入姓名" value="{{student.name}}" bindinput="onNameInput" class="input-field" />
+    </view>
+    <view class="input-group">
+        <label>年龄：</label>
+        <input placeholder="请输入年龄" value="{{student.age}}" bindinput="onAgeInput" class="input-field" />
+    </view>
+    <view class="input-group">
+        <label>障碍类型：</label>
+        <input placeholder="请输入障碍类型" value="{{student.disabilityType}}" bindinput="onDisabilityInput" class="input-field" />
+    </view>
+    <view class="input-group">
+        <label>性格：</label>
+        <input placeholder="请输入性格特点" value="{{student.personality}}" bindinput="onPersonalityInput" class="input-field" />
+    </view>
+    <view class="input-group">
+        <label>强化物：</label>
+        <input placeholder="请输入强化物" value="{{student.reinforcer}}" bindinput="onReinforcerInput" class="input-field" />
+    </view>
+    <button bindtap="saveStudent" class="action-button">{{saveButtonText}}</button>
+</view>    

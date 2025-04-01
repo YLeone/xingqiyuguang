@@ -1,0 +1,40 @@
+{
+    "pages": [
+        "pages/index/index",
+        "pages/arTraining/arTraining",
+        "pages/studentEdit/studentEdit",
+        "pages/caseDetail/caseDetail",
+        "pages/community/community",
+        "pages/addStudent/addStudent",
+        "pages/uploadPost/uploadPost",
+        "pages/postDetail/postDetail"
+    ],
+    "window": {
+        "backgroundTextStyle": "light",
+        "navigationBarBackgroundColor": "#fff",
+        "navigationBarTitleText": "特殊教育小程序",
+        "navigationBarTextStyle": "black"
+    },
+    "style": "v2",
+    "sitemapLocation": "sitemap.json",
+    "tabBar": {
+        "color": "#999",
+        "selectedColor": "#007aff",
+        "backgroundColor": "#fff",
+        "borderStyle": "white",
+        "list": [
+            {
+                "pagePath": "pages/index/index",
+                "text": "首页",
+                "iconPath": "images/home.png",
+                "selectedIconPath": "images/home_selected.png"
+            },
+            {
+                "pagePath": "pages/community/community",
+                "text": "社区",
+                "iconPath": "images/community.png",
+                "selectedIconPath": "images/community_selected.png"
+            }
+        ]
+    }
+}    

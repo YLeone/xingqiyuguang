@@ -1,0 +1,12 @@
+<view class="container">
+    <view class="page-title">{{pageTitle}}</view>
+    <view class="input-group">
+        <label class="label">提示词：</label>
+        <input placeholder="请输入生成教案的提示词" bindinput="onPromptInput" class="input-field" />
+    </view>
+    <button bindtap="generateLessonPlan" class="action-button">生成教案</button>
+    <view wx:if="{{lessonPlan}}" class="lesson-plan">
+        <view class="plan-title">生成的教案</view>
+        <view class="plan-content">{{lessonPlan}}</view>
+    </view>
+</view>    

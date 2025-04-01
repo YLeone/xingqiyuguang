@@ -1,0 +1,22 @@
+<view class="container">
+    <view class="page-title">{{pageTitle}}</view>
+    <button bindtap="addStudent" class="action-button">新增学生</button>
+    <view class="info-section">
+        <view class="section-title">{{studentSectionTitle}}</view>
+        <block wx:for="{{studentProfiles}}" wx:key="id">
+            <view class="info-item">
+                {{item.name}}
+                <button bindtap="editStudent" data-id="{{item.id}}" class="edit-button">编辑</button>
+            </view>
+        </block>
+    </view>
+    <view class="info-section">
+        <view class="section-title">{{caseSectionTitle}}</view>
+        <block wx:for="{{recommendedCases}}" wx:key="id">
+            <view class="info-item" bindtap="goToCaseDetail" data-id="{{item.id}}">
+                {{item.title}}
+            </view>
+        </block>
+    </view>
+    <button bindtap="goToARTraining" class="action-button">{{buttonText}}</button>
+</view>    

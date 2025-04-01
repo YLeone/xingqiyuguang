@@ -1,0 +1,5 @@
+<view class="container">
+    <view class="page-title">{{pageTitle}}</view>
+    <view class="ar-content">{{arContent}}</view>
+    <button bindtap="goBack" class="action-button">{{backButtonText}}</button>
+</view>    
