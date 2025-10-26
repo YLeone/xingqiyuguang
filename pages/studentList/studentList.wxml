@@ -1,0 +1,15 @@
+<view class="container">
+  <view class="section-title">学生列表</view>
+  <view class="student-list">
+    <block wx:for="{{studentProfiles}}" wx:key="id">
+      <view class="student-card">
+        <view class="student-info">
+          <text class="name">{{item.name}}</text>
+          <text class="details">年龄：{{item.age}}岁 | 班级：{{item.className}}</text>
+          <text class="details">障碍类型：{{item.disabilityType}} | 强化物：{{item.reinforcer}}</text>
+        </view>
+        <button bindtap="editStudent" data-id="{{item.id}}" class="edit-button">编辑</button>
+      </view>
+    </block>
+  </view>
+</view>

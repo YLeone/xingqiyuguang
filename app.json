@@ -1,4 +1,5 @@
 {
+    "lazyCodeLoading": "requiredComponents",
     "pages": [
         "pages/index/index",
         "pages/arTraining/arTraining",
@@ -7,12 +8,20 @@
         "pages/community/community",
         "pages/addStudent/addStudent",
         "pages/uploadPost/uploadPost",
-        "pages/postDetail/postDetail"
+        "pages/postDetail/postDetail",
+        "pages/lessonPlan/lessonPlan",
+        "pages/lessonPlanDetail/lessonPlanDetail",
+        "pages/webviewPage/webviewPage",
+        "pages/addClass/addClass",
+        "pages/classEdit/classEdit",
+        "pages/studentList/studentList",
+        "pages/classList/classList",
+        "pages/caseList/caseList"
     ],
     "window": {
         "backgroundTextStyle": "light",
         "navigationBarBackgroundColor": "#fff",
-        "navigationBarTitleText": "特殊教育小程序",
+        "navigationBarTitleText": "星启育光",
         "navigationBarTextStyle": "black"
     },
     "style": "v2",
@@ -24,17 +33,26 @@
         "borderStyle": "white",
         "list": [
             {
+    "lazyCodeLoading": "requiredComponents",
                 "pagePath": "pages/index/index",
                 "text": "首页",
                 "iconPath": "images/home.png",
                 "selectedIconPath": "images/home_selected.png"
             },
             {
+    "lazyCodeLoading": "requiredComponents",
                 "pagePath": "pages/community/community",
                 "text": "社区",
                 "iconPath": "images/community.png",
                 "selectedIconPath": "images/community_selected.png"
+            },
+            {
+    "lazyCodeLoading": "requiredComponents",
+                "pagePath": "pages/lessonPlan/lessonPlan",
+                "text": "教案生成",
+                "iconPath": "images/lessonPlan.png",
+                "selectedIconPath": "images/lessonPlan_selected.png"
             }
         ]
     }
-}    
+}

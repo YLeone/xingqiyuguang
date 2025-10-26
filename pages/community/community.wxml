@@ -11,9 +11,9 @@
                         <text>点赞: {{item.likes}}</text>
                         <text>留言: {{item.comments.length}}</text>
                     </view>
-                    <button wx:if="{{item.author === '当前用户'}}" bindtap="deletePost" data-id="{{item.id}}" class="delete-button">删除</button>
+                    <button wx:if="{{item.author === '当前用户'}}" data-id="{{item.id}}" catchtap="deletePost" class="delete-button">删除</button>
                 </view>
             </view>
         </block>
     </view>
-</view>    
+</view>

@@ -1,20 +1,20 @@
 <view class="container">
     <view class="page-title">{{pageTitle}}</view>
     <view class="input-group title-group">
-        <label class="title-label">标题：</label>
-        <input placeholder="请输入标题" bindinput="onTitleInput" class="input-field title-input-field" />
+        <label class="title-label" style="position: relative; left: 0rpx; top: -50rpx">标题：</label>
+        <input style="position: relative; left: 0rpx; top: -51rpx" placeholder="请输入标题" bindinput="onTitleInput" class="input-field title-input-field" />
     </view>
-    <view class="input-group content-group">
-        <label class="content-label">内容：</label>
-        <textarea placeholder="请输入内容" bindinput="onContentInput" class="input-field content-input-field" />
+    <view class="input-group content-group" style="height: 414rpx; display: flex; box-sizing: border-box">
+        <label class="content-label" style="position: relative; left: 0rpx; top: -118rpx">内容：</label>
+        <textarea style="position: relative; left: 0rpx; top: -118rpx; height: 377rpx; display: block; box-sizing: border-box" placeholder="请输入内容" bindinput="onContentInput" class="input-field content-input-field" />
     </view>
     <view class="input-group file-group">
-        <label class="file-label">上传文件：</label>
-        <button bindtap="chooseFile" class="action-button file-button">选择文件</button>
+        <label class="file-label" style="position: relative; left: 0rpx; top: -129rpx">上传文件：</label>
+        <button bindtap="chooseFile" class="action-button file-button" style="position: relative; left: 0rpx; top: -129rpx">选择文件</button>
         <view wx:if="{{filePath}}" class="file-info">
             已选择文件：{{filePath.split('/').pop()}}
             <button bindtap="removeFile" class="remove-button">移除</button>
         </view>
     </view>
-    <button bindtap="savePost" class="action-button">{{saveButtonText}}</button>
+    <button bindtap="savePost" class="action-button" style="position: relative; left: 0rpx; top: -102rpx">{{saveButtonText}}</button>
 </view>    

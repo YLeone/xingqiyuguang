@@ -1,0 +1,18 @@
+<view class="container">
+  <view class="page-title">案例列表</view>
+  <scroll-view scroll-y="true" class="scroll-container">
+    <block wx:for="{{caseList}}" wx:key="index">
+      <view class="case-card" bindtap="navigateToCaseDetail" data-caseid="{{item.id}}">
+        <view class="case-header">
+          <text class="case-title">{{item.title}}</text>
+          <text class="case-date">{{item.date}}</text>
+        </view>
+        
+        <view class="case-footer">
+          <text class="case-author">创建者：{{item.author}}</text>
+          <text class="case-tag {{item.tag}}">{{item.tagText}}</text>
+        </view>
+      </view>
+    </block>
+  </scroll-view>
+</view>

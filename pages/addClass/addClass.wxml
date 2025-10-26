@@ -1,0 +1,12 @@
+<view class="container">
+    <view class="page-title">{{pageTitle}}</view>
+    <view class="input-group">
+        <label>班级名称：</label>
+        <input placeholder="请输入班级名称" bindinput="onNameInput" class="input-field" />
+    </view>
+    <view class="input-group">
+        <label>班级介绍：</label>
+        <textarea placeholder="请输入班级介绍" bindinput="onDescriptionInput" class="input-field" /> 
+    </view>
+    <button bindtap="saveClass" class="action-button">{{saveButtonText}}</button>
+</view>

@@ -1,0 +1,77 @@
+/* pages/caseList/caseList.wxss */
+.container {
+  padding: 20rpx;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.page-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  padding: 30rpx 0;
+  text-align: center;
+  color: #333;
+}
+
+.scroll-container {
+  height: calc(100vh - 200rpx);
+}
+
+.case-card {
+  background: white;
+  margin: 20rpx;
+  padding: 30rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+.case-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.case-title {
+  font-size: 32rpx;
+  color: #333;
+  font-weight: 500;
+}
+
+.case-date {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.case-content {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20rpx;
+}
+
+.case-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.case-author {
+  font-size: 26rpx;
+  color: #888;
+}
+
+.case-tag {
+  padding: 8rpx 16rpx;
+  border-radius: 8rpx;
+  font-size: 24rpx;
+}
+
+.case-tag.typical {
+  background: #e6f4ff;
+  color: #1677ff;
+}
+
+.case-tag.normal {
+  background: #f6ffed;
+  color: #52c41a;
+}

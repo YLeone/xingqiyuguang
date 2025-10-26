@@ -13,6 +13,60 @@
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
+.tag-section {
+    margin: 20px 0;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tag-title {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.tag-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag-item {
+    padding: 8px 12px;
+    border-radius: 16px;
+    font-size: 14px;
+    color: #333;
+}
+
+.student-type {
+    background-color: #e6f7ff;
+    border: 1px solid #91d5ff;
+}
+
+.subject {
+    background-color: #f6ffed;
+    border: 1px solid #b7eb8f;
+}
+
+.intervention {
+    background-color: #fff7e6;
+    border: 1px solid #ffd591;
+}
+
+.action-button {
+    background-color: #007aff;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
 .case-title {
     font-size: 20px;
     font-weight: bold;
@@ -22,4 +76,4 @@
 
 .case-description {
     color: #777;
-}    
+}

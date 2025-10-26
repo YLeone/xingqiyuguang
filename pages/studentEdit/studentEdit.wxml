@@ -20,5 +20,15 @@
         <label>强化物：</label>
         <input placeholder="请输入强化物" value="{{student.reinforcer}}" bindinput="onReinforcerInput" class="input-field" />
     </view>
+    <view class="input-group">
+        <label>生日：</label>
+        <input placeholder="请输入生日" value="{{student.birthday}}" bindinput="onBirthdayInput" class="input-field" />
+    </view>
+    <view class="input-group">
+        <label>班级：</label>
+        <input placeholder="请输入班级" value="{{student.className}}" bindinput="onClassInput" bindblur="onClassBlur" class="input-field" />
+        <view class="error-message" wx:if="{{classError}}">该班级不存在，请先创建</view>
+    </view>
     <button bindtap="saveStudent" class="action-button">{{saveButtonText}}</button>
-</view>    
+    <view class="delete-button" bindtap="deleteStudent" data-id="{{student.id}}">删除</view>
+</view>

@@ -1,4 +1,7 @@
 <view class="container">
     <view class="page-title">{{pageTitle}}</view>
     <view>这里是班级管理页面，可进行班级和学生的统一管理。</view>
-</view>    
+</view>
+<view class="edit-button" bindtap="editClass" data-id="{{class.id}}">编辑</view>
+<view class="delete-button" bindtap="deleteClass" data-id="{{class.id}}">删除</view>
+<view class="action-button" bindtap="saveClass">保存</view>

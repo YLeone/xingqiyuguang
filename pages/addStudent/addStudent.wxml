@@ -20,5 +20,13 @@
         <label>强化物：</label>
         <input placeholder="请输入强化物" bindinput="onReinforcerInput" class="input-field" />
     </view>
+    <view class="input-group">
+        <label>生日：</label>
+        <input placeholder="请输入生日" bindinput="onBirthdayInput" class="input-field" />
+    </view>
+    <view class="input-group">
+        <label>班级：</label>
+        <input placeholder="请输入班级" bindinput="onClassInput" class="input-field" />
+    </view>
     <button bindtap="saveStudent" class="action-button">{{saveButtonText}}</button>
-</view>    
+</view>

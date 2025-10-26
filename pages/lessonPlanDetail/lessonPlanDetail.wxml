@@ -1,0 +1,25 @@
+<view class="container">
+  <view class="page-title">教案详情</view>
+  <view class="content-box">
+    <view class="content-display">{{lessonPlanContent}}</view>
+  </view>
+  
+  <view class="save-switch">
+    <text>保存教案：</text>
+    <switch checked="{{currentPlan.isSaved}}" bindchange="toggleSaveStatus" color="#07c160"/>
+  </view>
+  <button bindtap="handleSave" class="save-btn">{{currentPlan.isSaved ? '更新保存' : '暂不保存'}}</button>
+</view>
+<view class="plan-display">
+  <view class="input-box">
+    <view class="input-label">标题：</view>
+    <input type="text" value="{{currentPlan.title}}" bindinput="titleInputHandler" placeholder="请输入标题"/>
+  </view>
+  <view class="input-box">
+    <view class="input-label">内容：</view>
+    <textarea value="{{currentPlan.content}}" bindinput="contentInputHandler" placeholder="请输入内容"></textarea>
+  </view>
+  <view class="plan-meta">
+    <text>创建时间：{{currentPlan.date}}</text>
+  </view>
+</view>

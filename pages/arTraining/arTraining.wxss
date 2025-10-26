@@ -24,13 +24,21 @@
     background-color: #007aff;
     color: white;
     border: none;
-    padding: 15px;
+    padding: 20px 25px;
+    min-height: 60px;
     border-radius: 12px;
     font-size: 18px;
     text-align: center;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* 新增样式，确保按钮宽度适应内容 */
+    width: auto;
+    min-width: 120px;
+    white-space: nowrap;
+    overflow: visible;
+    text-overflow: clip;
+    margin-bottom: 10px; /* 新增属性，让按钮间有距离 */
 }
 
 .action-button:hover {
     background-color: #0056b3;
-}    
+}

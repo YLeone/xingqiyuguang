@@ -1,0 +1,20 @@
+<view class="container">
+  <view class="page-title">{{pageTitle}}</view>
+  <view class="input-group">
+    <label>班级名称：</label>
+    <input placeholder="请输入班级名称" value="{{class.className}}" bindinput="onClassNameInput" class="input-field" />
+  </view>
+  <view class="input-group">
+    <label>班级介绍：</label>
+    <textarea placeholder="请输入班级介绍" value="{{class.introduction}}" bindinput="onIntroductionInput" class="input-field" />
+  </view>
+  <button bindtap="saveClass" class="action-button">{{saveButtonText}}</button>
+  <view class="delete-button" bindtap="deleteClass" data-id="{{class.id}}">删除  
+</view>
+  <view class="student-list">
+    <view class="list-title">班级学生名单</view>
+    <view wx:for="{{students}}" wx:key="id" class="student-item">
+      {{item.name}}
+    </view>
+  </view>
+</view>

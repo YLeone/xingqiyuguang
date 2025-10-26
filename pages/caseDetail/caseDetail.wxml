@@ -2,4 +2,30 @@
     <view class="page-title">{{pageTitle}}</view>
     <view class="case-title">{{case.title}}</view>
     <view class="case-description">{{case.description}}</view>
-</view>    
+    <view class="tag-section">
+  <view class="tag-title">学生类型</view>
+  <view class="tag-group">
+    <block wx:for="{{case.studentType}}" wx:key="index">
+      <view class="tag-item student-type">{{item}}</view>
+    </block>
+  </view>
+</view>
+
+<view class="tag-section">
+  <view class="tag-title">教学科目</view>
+  <view class="tag-group">
+    <block wx:for="{{case.subject}}" wx:key="index">
+      <view class="tag-item subject">{{item}}</view>
+    </block>
+  </view>
+</view>
+
+<view class="tag-section">
+  <view class="tag-title">干预方法</view>
+  <view class="tag-group">
+    <block wx:for="{{case.interventionMethod}}" wx:key="index">
+      <view class="tag-item intervention">{{item}}</view>
+    </block>
+  </view>
+</view>
+</view>

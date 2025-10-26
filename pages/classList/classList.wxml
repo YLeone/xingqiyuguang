@@ -1,0 +1,14 @@
+<view class="container">
+  <view class="section-title">班级列表</view>
+  <view class="info-section">
+    <block wx:for="{{classProfiles}}" wx:key="id">
+      <view class="info-item">
+        <view class="info-content">
+          <text class="name">{{item.className}}</text>
+          <text class="details">学生人数：{{item.studentCount}}人</text>
+        </view>
+        <button bindtap="editClass" data-id="{{item.id}}" class="edit-button">编辑</button>
+      </view>
+    </block>
+  </view>
+</view>

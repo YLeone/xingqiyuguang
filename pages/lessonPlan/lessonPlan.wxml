@@ -1,0 +1,35 @@
+<view class="container">
+    <view class="page-title">教案生成</view>
+    <view class="ar-content">{{lessonPlan}}</view>
+    <view class="input-container">
+        <view>选择学生：</view>
+        <checkbox-group bindchange="onStudentCheckboxChange">
+          <label wx:for="{{students}}" wx:key="index">
+            <checkbox value="{{index}}"/>{{item}}
+          </label>
+        </checkbox-group>
+        <view>输入学习内容：</view>
+        <input placeholder="输入学习内容" bindinput="onLearningContentInput" />
+        <button bindtap="generateLessonPlan">生成教案</button>
+    </view>
+    <view class="image-container">
+  <image src="/images/lessonPlanAPI.png" mode="aspectFit" bindtap="previewImage" data-src="/images/lessonPlanAPI.png"/>
+  <text class="qr-tip">点击或扫描该二维码进入智能教案生成页面</text>
+</view>
+<view class="lessonplan-list">
+    <view wx:for="{{lessonPlans}}" wx:key="index" class="plan-card" bindtap="navigateToDetail" data-plan="{{item}}">
+        <view class="plan-header">
+            <text class="plan-title">{{item.title}}</text>
+            <text class="plan-date" style="position: relative; left: 31rpx; top: 0rpx">{{item.date}}</text>
+            <button class="delete-btn" catchtap="deletePlan" data-index="{{index}}">删除</button>
+        </view>
+        
+        <view class="plan-footer">
+            
+        </view>
+    </view>
+    <view wx:if="{{lessonPlans.length === 0}}" class="empty-tip">
+        暂无已保存教案
+    </view>
+</view>
+</view>

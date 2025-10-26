@@ -1,15 +1,33 @@
 Page({
     data: {
         pageTitle: '案例详情',
-        case: {}
+        case: {
+            title: '',
+            description: '',
+            studentType: [],
+            subject: [],
+            interventionMethod: []
+        }
     },
     onLoad(options) {
         const caseId = parseInt(options.id);
-        const pages = getCurrentPages();
-        const prevPage = pages[pages.length - 2];
-        const caseItem = prevPage.data.recommendedCases.find(c => c.id === caseId);
+        const cases = wx.getStorageSync('recommendedCases') || [];
+        const caseItem = cases.find(c => c.id === caseId) || {};
+        
+        if (!caseItem.id) {
+            wx.showToast({
+                title: '案例不存在',
+                icon: 'none'
+            });
+            setTimeout(() => wx.navigateBack(), 1500);
+        }
+
         this.setData({
-            case: caseItem
+            'case.title': caseItem.title || '未命名案例',
+            'case.description': caseItem.description || '暂无描述',
+            'case.studentType': caseItem.studentType || [],
+            'case.subject': caseItem.subject || [],
+            'case.interventionMethod': caseItem.interventionMethod || []
         });
     }
-});    
+});

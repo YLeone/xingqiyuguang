@@ -32,10 +32,16 @@
     margin-bottom: 10px;
     color: #777;
     display: flex;
-    align-items: center;
     justify-content: space-between;
     padding: 10px;
     border-bottom: 1px solid #eee;
+}
+
+.info-item > view:first-child {
+    flex: 1;
+    min-width: 120px;
+    text-align-last: justify;
+    padding-right: 15px;
 }
 
 .edit-button {
@@ -66,4 +72,4 @@
 
 .action-button:hover {
     background-color: #0056b3;
-}    
+}

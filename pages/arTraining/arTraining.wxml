@@ -1,5 +1,18 @@
 <view class="container">
     <view class="page-title">{{pageTitle}}</view>
-    <view class="ar-content">{{arContent}}</view>
-    <button bindtap="goBack" class="action-button">{{backButtonText}}</button>
-</view>    
+    <view class="ar-content">
+        <canvas canvas-id="cubeCanvas" style="width: 300px; height: 300px;"></canvas>
+    </view>
+    
+    <view class="control-group">
+        <view class="interaction-count">AR 交互次数: {{interactionCount}}</view>
+        <view class="elapsed-time">已用时间: {{elapsedTime}} 秒</view>
+    </view>
+
+    <view class="button-group">
+        <button bindtap="toggleTimer" class="action-button">{{timerButtonText}}</button>
+        <button bindtap="switchModel" class="action-button">切换模型（{{models[currentModelIndex]}}）</button>
+        <button bindtap="performInteraction" class="action-button">旋转模型</button>
+        <button bindtap="goBack" class="action-button">{{backButtonText}}</button>
+    </view>
+</view>

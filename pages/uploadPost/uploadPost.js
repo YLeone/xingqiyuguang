@@ -40,19 +40,18 @@ Page({
     savePost() {
         const pages = getCurrentPages();
         const prevPage = pages[pages.length - 2];
-        const newPost = {
-            id: new Date().getTime(),
-            author: '当前用户',
-            ...this.data.post,
-            filePath: this.data.filePath,
-            likes: 0,
-            comments: [],
-            hasLiked: false
+        const newPost = { 
+            id: new Date().getTime(), 
+            author: '当前用户', 
+            ...this.data.post, 
+            filePath: this.data.filePath, 
+            likes: 0, 
+            comments: [], 
+            hasLiked: false 
         };
         const newPosts = [...prevPage.data.posts, newPost];
-        prevPage.setData({
-            posts: newPosts
-        });
+        prevPage.setData({ posts: newPosts });
+        wx.setStorageSync('newPosts', newPosts); // 保存到本地存储
         wx.navigateBack();
     }
-});    
+});

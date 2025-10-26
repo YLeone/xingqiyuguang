@@ -4,15 +4,19 @@
     <view class="post-content">{{post.content}}</view>
     <view wx:if="{{post.filePath}}" class="file-info">
         附件：<text>{{post.filePath.split('/').pop()}}</text>
+        <image src="{{post.filePath}}" mode="aspectFit" style="width: 100px; height: 100px;" bindtap="previewImage"></image>
     </view>
     <button bindtap="likePost" class="like-button">{{post.hasLiked? '取消点赞' : '点赞'}}: {{post.likes}}</button>
-    <view class="comments-list">
-        <block wx:for="{{post.comments}}" wx:key="*this">
-            <view class="comment-item">{{item}}</view>
-        </block>
-    </view>
     <view class="comment-section">
         <textarea placeholder="请输入留言" bindinput="onCommentInput" class="input-field" style="min-height: 100px;"></textarea>
         <button bindtap="addComment" class="action-button">留言</button>
     </view>
-</view>    
+    <view class="comments-list">
+        <block wx:for="{{post.comments}}" wx:key="*this">
+            <view class="comment-item">
+                <text>{{item}}</text>
+                <button bindtap="deleteComment" data-index="{{index}}" class="delete-button">删除</button>
+            </view>
+        </block>
+    </view>
+</view>
